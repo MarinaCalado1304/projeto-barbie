@@ -1,0 +1,35 @@
+body{
+    background: linear-gradient(135deg,#ffb6d9,#ffcce6,#ffe6f2);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin:0;
+    padding:0;
+}
+
+.container{
+    margin-top:100px;
+}
+
+h1{
+    color:#d63384;
+    font-size:50px;
+}
+
+p{
+    color:#555;
+    font-size:20px;
+}
+
+.botao{
+    background:#ff69b4;
+    color:white;
+    padding:12px 25px;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.botao:hover{
+    background:#d63384;
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Consultar Livro</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:"Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg,#ffd6eb,#ffc2e2,#ffeaf5);
+    text-align:center;
+}
+
+/* título */
+
+h2{
+    color:#d63384;
+    margin-top:40px;
+}
+
+/* caixa */
+
+.container{
+    background:white;
+    width:350px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* campo */
+
+input{
+    width:90%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ffc2e2;
+    margin-top:15px;
+}
+
+/* botão */
+
+button{
+    margin-top:15px;
+    background:#ff69b4;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#d63384;
+}
+
+/* imagem */
+
+img{
+    width:120px;
+    margin-bottom:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="https://cdn-icons-png.flaticon.com/512/29/29302.png">
+
+<h2>Consultar Livro 📚</h2>
+
+<form action="/resultado/" method="GET">
+
+<input type="text" name="nome" placeholder="Digite o nome do livro">
+
+<br>
+
+<button type="submit">Buscar</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

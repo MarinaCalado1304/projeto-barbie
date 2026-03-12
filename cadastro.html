@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cadastro de Livro</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg,#ffd6eb,#ffc2e2,#ffeaf5);
+    text-align:center;
+}
+
+/* título */
+
+h2{
+    color:#d63384;
+}
+
+/* caixa do formulário */
+
+.form-container{
+    background:white;
+    width:350px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* inputs */
+
+input, textarea{
+    width:90%;
+    padding:10px;
+    border-radius:10px;
+    border:1px solid #ffc2e2;
+    margin-bottom:10px;
+}
+
+/* botão */
+
+button{
+    background:#ff69b4;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#d63384;
+}
+
+/* imagem */
+
+img{
+    width:120px;
+    margin-bottom:15px;
+}
+
+</style>
+
+<script>
+function validarFormulario(){
+
+let titulo = document.getElementById("titulo").value;
+let ano = document.getElementById("ano").value;
+let paginas = document.getElementById("paginas").value;
+
+if(titulo == ""){
+alert("Título obrigatório");
+return false;
+}
+
+if(isNaN(ano)){
+alert("Ano deve ser número");
+return false;
+}
+
+if(paginas <= 0){
+alert("Número de páginas inválido");
+return false;
+}
+
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="form-container">
+
+<img src="https://cdn-icons-png.flaticon.com/512/29/29302.png">
+
+<h2>Cadastrar Livro 📚</h2>
+
+<form method="POST" onsubmit="return validarFormulario()">
+{% csrf_token %}
+
+<input type="text" id="titulo" name="titulo" placeholder="Título"><br>
+
+<input type="text" name="autor" placeholder="Autor"><br>
+
+<input type="text" name="editora" placeholder="Editora"><br>
+
+<input type="text" id="ano" name="ano" placeholder="Ano"><br>
+
+<input type="number" id="paginas" name="paginas" placeholder="Número de páginas"><br>
+
+<input type="text" name="categoria" placeholder="Categoria"><br>
+
+<input type="text" name="isbn" placeholder="ISBN"><br>
+
+<input type="text" name="idioma" placeholder="Idioma"><br>
+
+<textarea name="descricao" placeholder="Descrição"></textarea><br>
+
+<input type="text" name="cadastrado_por" placeholder="Seu nome"><br>
+
+<button type="submit">Cadastrar</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

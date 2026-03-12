@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lista de Livros</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg,#ffd6eb,#ffc2e2,#ffeaf5);
+    text-align:center;
+}
+
+/* título */
+
+h2{
+    color:#d63384;
+    margin-top:40px;
+}
+
+/* caixa */
+
+.container{
+    background:white;
+    width:420px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* cada livro */
+
+.livro{
+    background:#fff0f6;
+    padding:12px;
+    margin:10px 0;
+    border-radius:12px;
+}
+
+/* links */
+
+a{
+    text-decoration:none;
+    color:#ff69b4;
+    font-weight:bold;
+}
+
+a:hover{
+    color:#d63384;
+}
+
+/* imagem */
+
+img{
+    width:110px;
+    margin-bottom:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="https://cdn-icons-png.flaticon.com/512/29/29302.png">
+
+<h2>Livros Cadastrados 📚</h2>
+
+{% for livro in livros %}
+
+<div class="livro">
+
+<p>
+{{livro.titulo}} -
+<a href="/detalhes/{{livro.id}}">Ver detalhes</a>
+</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+</html>
